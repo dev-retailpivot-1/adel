@@ -1,0 +1,278 @@
+openapi: 3.1.0
+info:
+  title: Adaptive Learning System API
+  version: 0.1.0
+  description: |
+    API del MVP. Contrato JSON versionado; validación en servidor.
+    Todas las respuestas usan esquemas versionados. El LLM propone; el motor valida.
+servers:
+  - url: http://localhost:8000
+    description: Desarrollo
+
+paths:
+  /health:
+    get:
+      summary: Estado de la API
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status: { type: string }
+                  app: { type: string }
+                  env: { type: string }
+
+  /api/lo:
+    get:
+      summary: Lista de LO con skills
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  lo:
+                    type: object
+                    properties:
+                      id: { type: string }
+                      title: { type: string }
+                      skills:
+                        type: array
+                        items:
+                          type: object
+                          properties:
+                            id: { type: string }
+                            name: { type: string }
+
+  /api/learner/{learner_id}/state:
+    get:
+      summary: Estado del estudiante por skill
+      parameters:
+        - in: path
+          name: learner_id
+          required: true
+          schema: { type: string }
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  learner_id: { type: string }
+                  states:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        skill_id: { type: string }
+                        state: { type: string, enum: [Expuesto, Practicado, Demostrado, Transferido, Retenido, Dominado] }
+                        score: { type: number }
+                        calibration_gap: { type: number }
+
+  /api/quiz/{lo_id}/answer:
+    post:
+      summary: Envía respuesta a un ítem del quiz
+      parameters:
+        - in: path
+          name: lo_id
+          required: true
+          schema: { type: string }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [learner_id, session_id, item_id, answer_key, confidence_declared]
+              properties:
+                learner_id: { type: string }
+                session_id: { type: string }
+                item_id: { type: string }
+                answer_key: { type: string, pattern: '^[A-D]$' }
+                confidence_declared: { type: number, minimum: 0, maximum: 1 }
+                help_level: { type: integer, minimum: 0, default: 0 }
+      responses:
+        '200':
+          description: Resultado con feedback y cambio de estado
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  item_id: { type: string }
+                  skill_id: { type: string }
+                  correct: { type: boolean }
+                  result: { type: string, enum: [correct, incorrect, partial] }
+                  feedback: { type: string }
+                  misconception_detected: { type: string, nullable: true }
+                  confidence_declared: { type: number }
+                  calibration_gap: { type: number }
+                  skill_score: { type: number }
+                  previous_state: { type: string }
+                  state: { type: string }
+                  state_changed: { type: boolean }
+                  explanation: { type: string }
+                  event_id: { type: string }
+        '404':
+          description: LO o ítem no encontrado
+
+  /api/quiz/{lo_id}/diagnostic:
+    post:
+      summary: Marca el diagnóstico inicial como completado
+      parameters:
+        - in: path
+          name: lo_id
+          required: true
+          schema: { type: string }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [learner_id, session_id, skill_id]
+              properties:
+                learner_id: { type: string }
+                session_id: { type: string }
+                skill_id: { type: string }
+      responses:
+        '200':
+          description: OK
+
+  /api/quiz/{lo_id}/content-viewed:
+    post:
+      summary: Marca el contenido como visto
+      parameters:
+        - in: path
+          name: lo_id
+          required: true
+          schema: { type: string }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [learner_id, session_id, skill_id]
+              properties:
+                learner_id: { type: string }
+                session_id: { type: string }
+                skill_id: { type: string }
+      responses:
+        '200':
+          description: OK
+
+  /api/tutor/{session_id}/message:
+    post:
+      summary: Envía un mensaje al tutor conversacional
+      parameters:
+        - in: path
+          name: session_id
+          required: true
+          schema: { type: string }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [learner_id, message]
+              properties:
+                learner_id: { type: string }
+                session_id: { type: string }
+                message: { type: string, minLength: 1, maxLength: 2000 }
+      responses:
+        '200':
+          description: Respuesta del tutor (JSON validado)
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  reply_text: { type: string, maxLength: 400 }
+                  scaffold_level: { type: integer, minimum: 1, maximum: 4 }
+                  detected_misconception: { type: string, nullable: true }
+                  integrity_flag: { type: string, nullable: true }
+
+  /api/evaluator/evaluate:
+    post:
+      summary: Evalúa una explicación con la rúbrica
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [text]
+              properties:
+                text: { type: string }
+      responses:
+        '200':
+          description: Evaluación con rúbrica
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  scores:
+                    type: object
+                    properties:
+                      criterion_1: { type: integer, minimum: 0, maximum: 3 }
+                      criterion_2: { type: integer, minimum: 0, maximum: 3 }
+                      criterion_3: { type: integer, minimum: 0, maximum: 3 }
+                      criterion_4: { type: integer, minimum: 0, maximum: 3 }
+                      criterion_5: { type: integer, minimum: 0, maximum: 3 }
+                  overall: { type: string, enum: [approved, not_approved] }
+                  justification: { type: string }
+                  detected_misconception: { type: string, nullable: true }
+                  confidence: { type: number, minimum: 0, maximum: 1 }
+
+  /api/teacher/cohort:
+    get:
+      summary: Progreso del cohorte (docente)
+      responses:
+        '200':
+          description: OK
+
+  /api/teacher/alerts:
+    get:
+      summary: Alertas activas (docente)
+      responses:
+        '200':
+          description: OK
+
+  /api/teacher/override:
+    post:
+      summary: Aplica un override con justificación (docente)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [teacher_id, learner_id, lo_id, previous_state, new_state, justification]
+              properties:
+                teacher_id: { type: string }
+                learner_id: { type: string }
+                lo_id: { type: string }
+                skill_id: { type: string, nullable: true }
+                previous_state: { type: string }
+                new_state: { type: string }
+                justification: { type: string }
+      responses:
+        '200':
+          description: OK
+
+components:
+  schemas:
+    Error:
+      type: object
+      properties:
+        detail: { type: string }

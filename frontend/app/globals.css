@@ -1,0 +1,160 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Centro de control de evidencia — tokens de instrumento.
+   Escena: aula con pantalla compartida; el panel se lee en oscuro,
+   con alto contraste y numerales tabulares. */
+:root {
+  --bg: #131519;
+  --surface: #1a1d22;
+  --raised: #21252c;
+  --line: #2a2f37;
+  --line-strong: #383e47;
+  --ink: #f3f0e8;
+  --muted: #9ba3ab;
+  --faint: #8a929b;
+  --accent: #e6a23c;
+  --accent-hover: #f0b354;
+  --accent-soft: #241c0e;
+  --accent-ink: #1a1206;
+  --ok: #62c08f;
+  --info: #6fb6d6;
+  --danger: #e06c5c;
+}
+
+/* Variante clara: papel térmico, tinta oscura. No es el mundo por defecto. */
+.light {
+  --bg: #f2efe8;
+  --surface: #faf8f3;
+  --raised: #ece8de;
+  --line: #d9d3c5;
+  --line-strong: #b8b0a0;
+  --ink: #1a1c20;
+  --muted: #5b626a;
+  --faint: #5f666d;
+  --accent: #a96f14;
+  --accent-hover: #8f5d0f;
+  --accent-soft: #f0e3cb;
+  --accent-ink: #fdf8ec;
+  --ok: #2f7d5b;
+  --info: #2f6f8f;
+  --danger: #b4453a;
+}
+
+* {
+  border-color: var(--line);
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Numerales tabulares para datos */
+.tnum {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1, "zero" 1;
+}
+
+@layer components {
+  /* Paneles: hilo fino, sin sombra difusa, sin radio grande */
+  .panel {
+    @apply bg-surface border border-line rounded-lg;
+  }
+  .panel-raised {
+    @apply bg-raised border border-line rounded-lg;
+  }
+  .label {
+    @apply text-[10px] font-mono uppercase tracking-[0.18em] text-faint;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-md px-3.5 py-2 text-[12px] font-medium
+      bg-ink text-bg border border-ink transition-colors duration-150
+      hover:bg-accent hover:border-accent hover:text-accent-ink
+      active:translate-y-px disabled:opacity-40 disabled:pointer-events-none;
+  }
+  .btn-accent {
+    @apply bg-accent text-accent-ink border-accent hover:bg-accent-hover hover:border-accent-hover hover:text-accent-ink;
+  }
+  .btn-ghost {
+    @apply bg-transparent text-muted border-line hover:text-ink hover:border-linestrong hover:bg-raised;
+  }
+  .input {
+    @apply w-full rounded-md border border-line bg-bg px-3 py-2 text-[13px] text-ink
+      placeholder:text-faint outline-none transition-colors
+      focus:border-accent focus:ring-1 focus:ring-accent;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-pill border border-line bg-surface px-2 py-0.5
+      text-[10px] font-mono uppercase tracking-wider text-muted;
+  }
+  .chip-dot {
+    @apply h-1.5 w-1.5 rounded-full;
+  }
+  .row {
+    @apply border-b border-line last:border-b-0;
+  }
+  .th {
+    @apply text-left text-[10px] font-mono uppercase tracking-[0.16em] text-faint pb-2;
+  }
+}
+
+/* Estados (color sobre la tinta, no gris) */
+.badge-dominado { @apply text-ok; }
+.badge-dominado .chip-dot { @apply bg-ok; }
+.badge-transferido { @apply text-info; }
+.badge-transferido .chip-dot { @apply bg-info; }
+.badge-retenido { @apply text-accent; }
+.badge-retenido .chip-dot { @apply bg-accent; }
+.badge-demostrado { @apply text-ink; }
+.badge-demostrado .chip-dot { @apply bg-ink; }
+.badge-practicado { @apply text-muted; }
+.badge-practicado .chip-dot { @apply bg-muted; }
+.badge-expuesto { @apply text-faint; }
+.badge-expuesto .chip-dot { @apply bg-faint; }
+
+/* Superficies del navegador: selección, caret, scrollbar, foco */
+::selection {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+:root {
+  caret-color: var(--accent);
+}
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb {
+  background: var(--line-strong);
+  border-radius: 999px;
+  border: 3px solid var(--bg);
+}
+::-webkit-scrollbar-track { background: transparent; }
+:focus-visible {
+  outline: 1px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

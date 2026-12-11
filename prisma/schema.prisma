@@ -1,0 +1,388 @@
+// Prisma schema — Adaptive Learning System (MVP)
+// PostgreSQL + pgvector. El ledger `Event` es append-only.
+// Generado a partir de `fase-1-bd-wireframes.md`. Requiere `prisma migrate dev`.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ---------- Identidades y perfil ----------
+
+model Learner {
+  id           String   @id @default(cuid())
+  display_name String?
+  locale       String   @default("es")
+  created_at   DateTime @default(now())
+  updated_at   DateTime @updatedAt
+
+  states               LearnerState[]
+  events               Event[]
+  tutor_sessions       TutorSession[]
+  diagnostic_responses DiagnosticResponse[]
+  review_schedules     ReviewSchedule[]
+  integrity_flags      IntegrityFlag[]
+  overrides_received   TeacherOverride[]
+}
+
+model Teacher {
+  id           String   @id @default(cuid())
+  display_name String
+  created_at   DateTime @default(now())
+
+  alerts_received TeacherAlert[]
+  overrides       TeacherOverride[]
+}
+
+// ---------- Contenido: LO Pack ----------
+
+model LearningObjective {
+  id          String   @id @default(cuid())
+  title       String
+  description String
+  version     String   @default("v1")
+  created_at  DateTime @default(now())
+
+  skills           Skill[]
+  rubrics          RubricCriterion[]
+  quiz_items       QuizItem[]
+  simulation_cases SimulationCase[]
+  transfer_cases   TransferCase[]
+  edges_from       ContentGraphEdge[] @relation("FromSkill")
+  edges_to         ContentGraphEdge[] @relation("ToSkill")
+}
+
+model Skill {
+  id          String   @id @default(cuid())
+  lo_id       String
+  lo          LearningObjective @relation(fields: [lo_id], references: [id])
+  name        String
+  description String
+
+  misconceptions   Misconception[]
+  quiz_items       QuizItem[]
+  states           LearnerState[]
+  events           Event[]
+  review_schedules ReviewSchedule[]
+}
+
+model Misconception {
+  id                String   @id @default(cuid())
+  skill_id          String
+  skill             Skill    @relation(fields: [skill_id], references: [id])
+  name              String
+  description       String
+  detection_pattern String?
+
+  quiz_items          QuizItem[]
+  diagnostic_responses DiagnosticResponse[]
+}
+
+model RubricCriterion {
+  id          String   @id @default(cuid())
+  lo_id       String
+  lo          LearningObjective @relation(fields: [lo_id], references: [id])
+  name        String
+  description String
+  levels      Json
+  version     String   @default("rubric_v1")
+}
+
+model QuizItem {
+  id               String   @id @default(cuid())
+  skill_id         String
+  skill            Skill    @relation(fields: [skill_id], references: [id])
+  difficulty       String
+  misconception_id String?
+  misconception    Misconception? @relation(fields: [misconception_id], references: [id])
+  question         String
+  options          Json
+  correct_answer   String
+  explanation      String
+  parallel_group   String?
+}
+
+model SimulationCase {
+  id          String   @id @default(cuid())
+  lo_id       String
+  lo          LearningObjective @relation(fields: [lo_id], references: [id])
+  act         Int
+  title       String
+  description String
+  variables   Json
+  decisions   Json
+  rules       Json
+}
+
+model TransferCase {
+  id                    String   @id @default(cuid())
+  lo_id                 String
+  lo                    LearningObjective @relation(fields: [lo_id], references: [id])
+  title                 String
+  description           String
+  structure             Json
+  equivalence_validated Boolean  @default(false)
+  reviewed_by           String?
+}
+
+model ContentGraphEdge {
+  id            String @id @default(cuid())
+  from_skill_id String
+  from_skill    Skill  @relation("FromSkill", fields: [from_skill_id], references: [id])
+  to_skill_id   String
+  to_skill      Skill  @relation("ToSkill", fields: [to_skill_id], references: [id])
+  relation      String
+
+  @@unique([from_skill_id, to_skill_id])
+}
+
+// ---------- Ejecución y evidencia ----------
+
+model Session {
+  id         String   @id @default(cuid())
+  learner_id String
+  started_at DateTime @default(now())
+  ended_at   DateTime?
+  mode       String
+
+  events        Event[]
+  tutor_session TutorSession?
+}
+
+model Event {
+  event_id             String   @id @default(uuid())
+  event_type           String
+  learner_id           String
+  learner              Learner  @relation(fields: [learner_id], references: [id])
+  lo_id                String?
+  skill_id             String?
+  skill                Skill?   @relation(fields: [skill_id], references: [id])
+  source               String
+  session_id           String?
+  session              Session? @relation(fields: [session_id], references: [id])
+  timestamp            DateTime @default(now())
+  evidence_type        String?
+  help_level           Int?
+  result               String?
+  confidence_declared  Float?
+  detection_confidence Float?
+  context              Json?
+  weight               Float?
+  explanation          String?
+
+  @@index([learner_id, skill_id, timestamp])
+  @@index([event_type])
+  @@index([learner_id, event_type])
+}
+
+model LearnerState {
+  id            String   @id @default(cuid())
+  learner_id    String
+  learner       Learner  @relation(fields: [learner_id], references: [id])
+  lo_id         String
+  skill_id      String
+  skill         Skill    @relation(fields: [skill_id], references: [id])
+  state         String
+  score         Float    @default(0)
+  updated_at    DateTime @updatedAt
+  last_event_id String?
+
+  @@unique([learner_id, skill_id])
+  @@index([learner_id, lo_id])
+}
+
+model CalibrationWindow {
+  id                   String   @id @default(cuid())
+  learner_id           String
+  skill_id             String
+  window_start         DateTime
+  window_end           DateTime
+  gap                  Float
+  high_confidence_errors Int      @default(0)
+
+  @@index([learner_id, skill_id])
+}
+
+model IntegrityFlag {
+  id          String   @id @default(cuid())
+  learner_id  String
+  learner     Learner  @relation(fields: [learner_id], references: [id])
+  event_id    String?
+  flag_type   String
+  description String
+  status      String   @default("open")
+  created_at  DateTime @default(now())
+
+  @@index([learner_id, status])
+}
+
+model ReviewSchedule {
+  id           String   @id @default(cuid())
+  learner_id   String
+  learner      Learner  @relation(fields: [learner_id], references: [id])
+  skill_id     String
+  skill        Skill    @relation(fields: [skill_id], references: [id])
+  scheduled_at DateTime
+  status       String   @default("pending")
+  item_id      String?
+  created_at   DateTime @default(now())
+
+  @@index([learner_id, scheduled_at])
+}
+
+model TeacherAlert {
+  id          String   @id @default(cuid())
+  teacher_id  String
+  teacher     Teacher  @relation(fields: [teacher_id], references: [id])
+  learner_id  String?
+  lo_id       String?
+  alert_type  String
+  description String
+  status      String   @default("open")
+  created_at  DateTime @default(now())
+
+  @@index([teacher_id, status])
+}
+
+model TeacherOverride {
+  id             String   @id @default(cuid())
+  teacher_id     String
+  teacher        Teacher  @relation(fields: [teacher_id], references: [id])
+  learner_id     String
+  learner        Learner  @relation(fields: [learner_id], references: [id])
+  lo_id          String
+  skill_id       String?
+  previous_state String
+  new_state      String
+  justification  String
+  created_at     DateTime @default(now())
+}
+
+model DiagnosticResponse {
+  id                 String   @id @default(cuid())
+  learner_id         String
+  learner            Learner  @relation(fields: [learner_id], references: [id])
+  lo_id              String
+  skill_id           String?
+  response_text      String
+  misconception_id   String?
+  misconception      Misconception? @relation(fields: [misconception_id], references: [id])
+  confidence_declared Float?
+  created_at         DateTime @default(now())
+}
+
+model TutorSession {
+  id                    String   @id @default(cuid())
+  session_id            String   @unique
+  session               Session  @relation(fields: [session_id], references: [id])
+  learner_id            String
+  learner               Learner  @relation(fields: [learner_id], references: [id])
+  lo_id                 String
+  started_at            DateTime @default(now())
+  ended_at              DateTime?
+  learner_state_snapshot Json
+  messages              Json[]
+}
+
+// ---------- Configuración versionada ----------
+
+model Configuration {
+  id         String   @id @default(cuid())
+  key        String   @unique
+  value      Json
+  version    String
+  updated_at DateTime @updatedAt
+  updated_by String?
+}
+
+// ---------- Fase 7: Cohorte, grupos y competición ----------
+// La implementación real está en backend/app/db.py (SQLAlchemy).
+// Este esquema es la referencia canónica.
+
+model Cohort {
+  id         String   @id @default(cuid())
+  name       String
+  lo_id      String
+  teacher_id String
+  created_at DateTime @default(now())
+}
+
+model LearnerGroup {
+  id           String   @id @default(cuid())
+  cohort_id    String
+  name         String
+  is_ai        Boolean  @default(false)
+  ai_strategy  String?
+  created_at   DateTime @default(now())
+}
+
+model GroupMember {
+  id         String   @id @default(cuid())
+  group_id   String
+  learner_id String
+  role       String   @default("member")
+  joined_at  DateTime @default(now())
+}
+
+model Competition {
+  id               String    @id @default(cuid())
+  cohort_id        String
+  lo_id            String
+  case_id          String
+  ecosystem_id     String
+  teacher_id       String
+  status           String    @default("pending")
+  current_round    Int       @default(0)
+  deadline_minutes Int       @default(1440)
+  state_json       Json?
+  created_at       DateTime  @default(now())
+  started_at       DateTime?
+  finished_at      DateTime?
+}
+
+model Round {
+  id             String    @id @default(cuid())
+  competition_id String
+  decision_id    String
+  act            Int
+  round_index    Int
+  status         String    @default("open")
+  deadline       DateTime?
+  opened_at      DateTime  @default(now())
+  resolved_at    DateTime?
+}
+
+model Submission {
+  id            String   @id @default(cuid())
+  round_id      String
+  group_id      String
+  option_key    String
+  proposed_by   String
+  confirmations Json     @default("[]")
+  rejections    Json     @default("[]")
+  consensus     Boolean  @default(false)
+  is_carry_over Boolean  @default(false)
+  created_at    DateTime @default(now())
+}
+
+model Ecosystem {
+  id             String   @id @default(cuid())
+  lo_id          String
+  mentor_persona Json
+  quiz_items     Json
+  case_config    Json
+  created_at     DateTime @default(now())
+}
+
+model LOLibrary {
+  id          String   @id @default(cuid())
+  lo_id       String   @unique
+  title       String
+  description String
+  version     String   @default("v1")
+  is_active   Boolean  @default(true)
+}

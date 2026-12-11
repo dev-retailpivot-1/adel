@@ -1,0 +1,5667 @@
+{
+  "competition_id": "comp_d8bea4c41a49",
+  "state": {
+    "competition_id": "comp_d8bea4c41a49",
+    "cohort_id": "coh_64e20b621538",
+    "lo_id": "lo_asteroid_01",
+    "status": "finished",
+    "stage_index": 3,
+    "stage_round": 0,
+    "current_round": 5,
+    "deadline_minutes": 1440,
+    "stage_rounds": {
+      "travesia": 2,
+      "minado": 2,
+      "vuelta": 2
+    },
+    "seed": 3926917067,
+    "groups": {
+      "grp_bd7298d4fc81": {
+        "group_id": "grp_bd7298d4fc81",
+        "name": "Grupo 1",
+        "members": [
+          "stu_c2",
+          "stu_b1"
+        ],
+        "is_ai": false,
+        "ai_strategy": "cautious",
+        "variables": {
+          "budget": 0,
+          "debt": 61.78,
+          "revenue": 67.21,
+          "deaths": 0,
+          "death_cost": 0,
+          "npv": -157.51,
+          "reputation": 50,
+          "sold": 34.68,
+          "material_returned": 34.68,
+          "rockets": 1,
+          "fuel_stock": 124,
+          "progress": 6,
+          "team_trust": 100,
+          "rocket_risk": 0,
+          "production": 34.68333333333334,
+          "transport_capacity": 85.80000000000001,
+          "relationships": 0,
+          "data": 80,
+          "talento": 80,
+          "propulsion": 98,
+          "estructura": 92,
+          "navegacion": 80,
+          "comunicaciones": 26,
+          "centro_control": 26,
+          "estacion": 26,
+          "liderazgo": 100,
+          "insumos": 92
+        },
+        "last_winners": {
+          "data": "B",
+          "talento": "B",
+          "propulsion": "B",
+          "estructura": "B",
+          "navegacion": "B",
+          "comunicaciones": "C",
+          "centro_control": "C",
+          "estacion": "C",
+          "liderazgo": "A",
+          "insumos": "B"
+        },
+        "flags": {
+          "cartel": false,
+          "synergy_cohete_integral": true,
+          "comeback": true
+        },
+        "roles": {
+          "stu_c2": "finanzas",
+          "stu_b1": "ingenieria"
+        },
+        "predictions": {
+          "travesia": {
+            "stu_c2": {
+              "arrival_round": 8,
+              "tons": 120,
+              "npv": 60,
+              "at": "2026-11-15T18:41:29.526575+00:00"
+            },
+            "stu_b1": {
+              "arrival_round": 8,
+              "tons": 120,
+              "npv": 60,
+              "at": "2026-11-15T18:41:29.606517+00:00"
+            }
+          },
+          "minado": {
+            "stu_c2": {
+              "arrival_round": 8,
+              "tons": 120,
+              "npv": 60,
+              "at": "2026-11-15T18:41:38.744735+00:00"
+            },
+            "stu_b1": {
+              "arrival_round": 8,
+              "tons": 120,
+              "npv": 60,
+              "at": "2026-11-15T18:41:38.789016+00:00"
+            }
+          },
+          "vuelta": {
+            "stu_c2": {
+              "arrival_round": 8,
+              "tons": 120,
+              "npv": 60,
+              "at": "2026-11-15T18:41:48.250494+00:00"
+            },
+            "stu_b1": {
+              "arrival_round": 8,
+              "tons": 120,
+              "npv": 60,
+              "at": "2026-11-15T18:41:48.296075+00:00"
+            }
+          }
+        },
+        "cash_flows": [
+          {
+            "round_index": 0,
+            "stage_id": "travesia",
+            "stage_index": 0,
+            "cost": 35,
+            "revenue": 0,
+            "interest": 0,
+            "death_cost": 0,
+            "net": -35
+          },
+          {
+            "round_index": 1,
+            "stage_id": "travesia",
+            "stage_index": 0,
+            "cost": 35,
+            "revenue": 0,
+            "interest": 0,
+            "death_cost": 0,
+            "net": -35
+          },
+          {
+            "round_index": 2,
+            "stage_id": "minado",
+            "stage_index": 1,
+            "cost": 45.5,
+            "revenue": 0,
+            "interest": 0,
+            "death_cost": 0,
+            "net": -45.5
+          },
+          {
+            "round_index": 3,
+            "stage_id": "minado",
+            "stage_index": 1,
+            "cost": 45.5,
+            "revenue": 0,
+            "interest": 0,
+            "death_cost": 0,
+            "net": -45.5
+          },
+          {
+            "round_index": 3,
+            "stage_id": "minado",
+            "stage_index": 1,
+            "cost": 0,
+            "revenue": 0,
+            "interest": 3.05,
+            "death_cost": 0,
+            "net": -3.05
+          },
+          {
+            "round_index": 4,
+            "stage_id": "vuelta",
+            "stage_index": 2,
+            "cost": 6,
+            "revenue": 0,
+            "interest": 0,
+            "death_cost": 0,
+            "net": -6
+          },
+          {
+            "round_index": 4,
+            "stage_id": "vuelta",
+            "stage_index": 2,
+            "cost": 28,
+            "revenue": 0,
+            "interest": 0,
+            "death_cost": 0,
+            "net": -28
+          },
+          {
+            "round_index": 4,
+            "stage_id": "vuelta",
+            "stage_index": 2,
+            "cost": 0,
+            "revenue": 67.21,
+            "interest": 0,
+            "death_cost": 0,
+            "net": 67.21
+          },
+          {
+            "round_index": 5,
+            "stage_id": "vuelta",
+            "stage_index": 2,
+            "cost": 28,
+            "revenue": 0,
+            "interest": 0,
+            "death_cost": 0,
+            "net": -28
+          },
+          {
+            "round_index": 5,
+            "stage_id": "vuelta",
+            "stage_index": 2,
+            "cost": 0,
+            "revenue": 0,
+            "interest": 2.94,
+            "death_cost": 0,
+            "net": -2.94
+          }
+        ],
+        "pending_shipments": [],
+        "first_arrival_round": 4,
+        "finished": false,
+        "crew": [
+          {
+            "name": "A. Ibarra",
+            "role": "piloto"
+          },
+          {
+            "name": "L. Ferrer",
+            "role": "minera"
+          },
+          {
+            "name": "D. Soto",
+            "role": "ingeniero de vuelo"
+          },
+          {
+            "name": "M. Roca",
+            "role": "geóloga"
+          }
+        ],
+        "withhold": false,
+        "withhold_votes": {},
+        "withheld": [],
+        "bids": {
+          "stu_c2": {
+            "window_id": "temprana",
+            "amount": 6
+          }
+        },
+        "window": {
+          "id": "temprana",
+          "label": "Ventana temprana",
+          "arrival_offset": -1,
+          "price_multiplier": 1.1,
+          "cost": 8
+        }
+      },
+      "grp_e8ddcc441512": {
+        "group_id": "grp_e8ddcc441512",
+        "name": "Grupo 2",
+        "members": [
+          "stu_a1",
+          "stu_c1"
+        ],
+        "is_ai": false,
+        "ai_strategy": "cautious",
+        "variables": {
+          "budget": 0,
+          "debt": 94.02000000000001,
+          "revenue": 30.51,
+          "deaths": 0,
+          "death_cost": 0,
+          "npv": -186.76,
+          "reputation": 50,
+          "sold": 34.68,
+          "material_returned": 34.68,
+          "rockets": 1,
+          "fuel_stock": 124,
+          "progress": 6,
+          "team_trust": 100,
+          "rocket_risk": 0,
+          "production": 34.68333333333334,
+          "transport_capacity": 85.80000000000001,
+          "relationships": 0,
+          "data": 80,
+          "talento": 80,
+          "propulsion": 98,
+          "estructura": 92,
+          "navegacion": 80,
+          "comunicaciones": 26,
+          "centro_control": 26,
+          "estacion": 26,
+          "liderazgo": 100,
+          "insumos": 92
+        },
+        "last_winners": {
+          "data": "B",
+          "talento": "B",
+          "propulsion": "B",
+          "estructura": "B",
+          "navegacion": "B",
+          "comunicaciones": "C",
+          "centro_control": "C",
+          "estacion": "C",
+          "liderazgo": "A",
+          "insumos": "B"
+        },
+        "flags": {
+          "cartel": false,
+          "synergy_cohete_integral": true
+        },
+        "roles": {
+          "stu_a1": "finanzas",
+          "stu_c1": "ingenieria"
+        },
+        "predictions": {
+          "travesia": {
+            "stu_a1": {
+              "arrival_round": 8,
+              "tons": 120,
+              "npv": 60,
+              "at": "2026-11-15T18:41:29.661979+00:00"
+            },
+            "stu_c1": {
+              "arrival_round": 8,
+              "tons": 120,
+              "npv": 60,
+              "at": "2026-11-15T18:41:29.715250+00:00"
+            }
+          },
+          "minado": {
+            "stu_a1": {
+              "arrival_round": 8,
+              "tons": 120,
+              "npv": 60,
+              "at": "2026-11-15T18:41:38.833995+00:00"
+            },
+            "stu_c1": {
+              "arrival_round": 8,
+              "tons": 120,
+              "npv": 60,
+              "at": "2026-11-15T18:41:38.881015+00:00"
+            }
+          },
+          "vuelta": {
+            "stu_a1": {
+              "arrival_round": 8,
+              "tons": 120,
+              "npv": 60,
+              "at": "2026-11-15T18:41:48.342270+00:00"
+            },
+            "stu_c1": {
+              "arrival_round": 8,
+              "tons": 120,
+              "npv": 60,
+              "at": "2026-11-15T18:41:48.391088+00:00"
+            }
+          }
+        },
+        "cash_flows": [
+          {
+            "round_index": 0,
+            "stage_id": "travesia",
+            "stage_index": 0,
+            "cost": 35,
+            "revenue": 0,
+            "interest": 0,
+            "death_cost": 0,
+            "net": -35
+          },
+          {
+            "round_index": 1,
+            "stage_id": "travesia",
+            "stage_index": 0,
+            "cost": 35,
+            "revenue": 0,
+            "interest": 0,
+            "death_cost": 0,
+            "net": -35
+          },
+          {
+            "round_index": 2,
+            "stage_id": "minado",
+            "stage_index": 1,
+            "cost": 45.5,
+            "revenue": 0,
+            "interest": 0,
+            "death_cost": 0,
+            "net": -45.5
+          },
+          {
+            "round_index": 3,
+            "stage_id": "minado",
+            "stage_index": 1,
+            "cost": 45.5,
+            "revenue": 0,
+            "interest": 0,
+            "death_cost": 0,
+            "net": -45.5
+          },
+          {
+            "round_index": 3,
+            "stage_id": "minado",
+            "stage_index": 1,
+            "cost": 0,
+            "revenue": 0,
+            "interest": 3.05,
+            "death_cost": 0,
+            "net": -3.05
+          },
+          {
+            "round_index": 4,
+            "stage_id": "vuelta",
+            "stage_index": 2,
+            "cost": 28,
+            "revenue": 0,
+            "interest": 0,
+            "death_cost": 0,
+            "net": -28
+          },
+          {
+            "round_index": 5,
+            "stage_id": "vuelta",
+            "stage_index": 2,
+            "cost": 28,
+            "revenue": 0,
+            "interest": 0,
+            "death_cost": 0,
+            "net": -28
+          },
+          {
+            "round_index": 5,
+            "stage_id": "vuelta",
+            "stage_index": 2,
+            "cost": 0,
+            "revenue": 30.51,
+            "interest": 0,
+            "death_cost": 0,
+            "net": 30.51
+          },
+          {
+            "round_index": 5,
+            "stage_id": "vuelta",
+            "stage_index": 2,
+            "cost": 0,
+            "revenue": 0,
+            "interest": 4.48,
+            "death_cost": 0,
+            "net": -4.48
+          }
+        ],
+        "pending_shipments": [],
+        "first_arrival_round": 5,
+        "finished": false,
+        "crew": [
+          {
+            "name": "A. Ibarra",
+            "role": "piloto"
+          },
+          {
+            "name": "L. Ferrer",
+            "role": "minera"
+          },
+          {
+            "name": "D. Soto",
+            "role": "ingeniero de vuelo"
+          },
+          {
+            "name": "M. Roca",
+            "role": "geóloga"
+          }
+        ],
+        "withhold": false,
+        "withhold_votes": {},
+        "withheld": [],
+        "bids": {},
+        "window": {
+          "id": "media",
+          "label": "Ventana media",
+          "arrival_offset": 0,
+          "price_multiplier": 1,
+          "cost": 3
+        }
+      },
+      "grp_00fc5e468e95": {
+        "group_id": "grp_00fc5e468e95",
+        "name": "Grupo 3",
+        "members": [
+          "stu_a2",
+          "stu_b2"
+        ],
+        "is_ai": false,
+        "ai_strategy": "cautious",
+        "variables": {
+          "budget": 0,
+          "debt": 126.05,
+          "revenue": 0,
+          "deaths": 0,
+          "death_cost": 0,
+          "npv": -215.81,
+          "reputation": 50,
+          "sold": 0,
+          "material_returned": 0,
+          "rockets": 1,
+          "fuel_stock": 124,
+          "progress": 6,
+          "team_trust": 100,
+          "rocket_risk": 0,
+          "production": 34.68333333333334,
+          "transport_capacity": 85.80000000000001,
+          "relationships": 0,
+          "data": 80,
+          "talento": 80,
+          "propulsion": 98,
+          "estructura": 92,
+          "navegacion": 80,
+          "comunicaciones": 26,
+          "centro_control": 26,
+          "estacion": 26,
+          "liderazgo": 100,
+          "insumos": 92
+        },
+        "last_winners": {
+          "data": "B",
+          "talento": "B",
+          "propulsion": "B",
+          "estructura": "B",
+          "navegacion": "B",
+          "comunicaciones": "C",
+          "centro_control": "C",
+          "estacion": "C",
+          "liderazgo": "A",
+          "insumos": "B"
+        },
+        "flags": {
+          "cartel": false,
+          "synergy_cohete_integral": true
+        },
+        "roles": {
+          "stu_a2": "finanzas",
+          "stu_b2": "ingenieria"
+        },
+        "predictions": {
+          "travesia": {
+            "stu_a2": {
+              "arrival_round": 8,
+              "tons": 120,
+              "npv": 60,
+              "at": "2026-11-15T18:41:29.776915+00:00"
+            },
+            "stu_b2": {
+              "arrival_round": 8,
+              "tons": 120,
+              "npv": 60,
+              "at": "2026-11-15T18:41:29.835222+00:00"
+            }
+          },
+          "minado": {
+            "stu_a2": {
+              "arrival_round": 8,
+              "tons": 120,
+              "npv": 60,
+              "at": "2026-11-15T18:41:38.927376+00:00"
+            },
+            "stu_b2": {
+              "arrival_round": 8,
+              "tons": 120,
+              "npv": 60,
+              "at": "2026-11-15T18:41:38.979750+00:00"
+            }
+          },
+          "vuelta": {
+            "stu_a2": {
+              "arrival_round": 8,
+              "tons": 120,
+              "npv": 60,
+              "at": "2026-11-15T18:41:48.437449+00:00"
+            },
+            "stu_b2": {
+              "arrival_round": 8,
+              "tons": 120,
+              "npv": 60,
+              "at": "2026-11-15T18:41:48.485207+00:00"
+            }
+          }
+        },
+        "cash_flows": [
+          {
+            "round_index": 0,
+            "stage_id": "travesia",
+            "stage_index": 0,
+            "cost": 35,
+            "revenue": 0,
+            "interest": 0,
+            "death_cost": 0,
+            "net": -35
+          },
+          {
+            "round_index": 1,
+            "stage_id": "travesia",
+            "stage_index": 0,
+            "cost": 35,
+            "revenue": 0,
+            "interest": 0,
+            "death_cost": 0,
+            "net": -35
+          },
+          {
+            "round_index": 2,
+            "stage_id": "minado",
+            "stage_index": 1,
+            "cost": 45.5,
+            "revenue": 0,
+            "interest": 0,
+            "death_cost": 0,
+            "net": -45.5
+          },
+          {
+            "round_index": 3,
+            "stage_id": "minado",
+            "stage_index": 1,
+            "cost": 45.5,
+            "revenue": 0,
+            "interest": 0,
+            "death_cost": 0,
+            "net": -45.5
+          },
+          {
+            "round_index": 3,
+            "stage_id": "minado",
+            "stage_index": 1,
+            "cost": 0,
+            "revenue": 0,
+            "interest": 3.05,
+            "death_cost": 0,
+            "net": -3.05
+          },
+          {
+            "round_index": 4,
+            "stage_id": "vuelta",
+            "stage_index": 2,
+            "cost": 28,
+            "revenue": 0,
+            "interest": 0,
+            "death_cost": 0,
+            "net": -28
+          },
+          {
+            "round_index": 5,
+            "stage_id": "vuelta",
+            "stage_index": 2,
+            "cost": 28,
+            "revenue": 0,
+            "interest": 0,
+            "death_cost": 0,
+            "net": -28
+          },
+          {
+            "round_index": 5,
+            "stage_id": "vuelta",
+            "stage_index": 2,
+            "cost": 0,
+            "revenue": 0,
+            "interest": 6,
+            "death_cost": 0,
+            "net": -6
+          }
+        ],
+        "pending_shipments": [
+          {
+            "depart_round": 4,
+            "arrive_round": 6,
+            "tons": 34.68
+          }
+        ],
+        "first_arrival_round": null,
+        "finished": false,
+        "crew": [
+          {
+            "name": "A. Ibarra",
+            "role": "piloto"
+          },
+          {
+            "name": "L. Ferrer",
+            "role": "minera"
+          },
+          {
+            "name": "D. Soto",
+            "role": "ingeniero de vuelo"
+          },
+          {
+            "name": "M. Roca",
+            "role": "geóloga"
+          }
+        ],
+        "withhold": false,
+        "withhold_votes": {},
+        "withheld": [],
+        "bids": {},
+        "window": {
+          "id": "tardia",
+          "label": "Ventana tardía",
+          "arrival_offset": 1,
+          "price_multiplier": 0.92,
+          "cost": 0
+        }
+      },
+      "grp_00c33e44d665": {
+        "group_id": "grp_00c33e44d665",
+        "name": "Grupo IA",
+        "members": [],
+        "is_ai": true,
+        "ai_strategy": "cautious",
+        "variables": {
+          "budget": 0,
+          "debt": 143.08,
+          "revenue": 41.65,
+          "deaths": 0,
+          "death_cost": 0,
+          "npv": -234.08,
+          "reputation": 50,
+          "sold": 34.68,
+          "material_returned": 34.68,
+          "rockets": 1,
+          "fuel_stock": 124,
+          "progress": 16,
+          "team_trust": 100,
+          "rocket_risk": 0,
+          "production": 34.68333333333334,
+          "transport_capacity": 85.80000000000001,
+          "relationships": 0,
+          "data": 80,
+          "talento": 80,
+          "propulsion": 98,
+          "estructura": 92,
+          "navegacion": 80,
+          "comunicaciones": 86.00000000000001,
+          "centro_control": 80,
+          "estacion": 86.00000000000001,
+          "liderazgo": 80,
+          "insumos": 92
+        },
+        "last_winners": {
+          "data": "B",
+          "talento": "B",
+          "propulsion": "B",
+          "estructura": "B",
+          "navegacion": "B",
+          "comunicaciones": "B",
+          "centro_control": "B",
+          "estacion": "B",
+          "liderazgo": "B",
+          "insumos": "B"
+        },
+        "flags": {
+          "cartel": false,
+          "synergy_cohete_integral": true,
+          "synergy_tripulacion_integral": true,
+          "synergy_inteligencia_operativa": true
+        },
+        "roles": {},
+        "predictions": {},
+        "cash_flows": [
+          {
+            "round_index": 0,
+            "stage_id": "travesia",
+            "stage_index": 0,
+            "cost": 44,
+            "revenue": 0,
+            "interest": 0,
+            "death_cost": 0,
+            "net": -44
+          },
+          {
+            "round_index": 1,
+            "stage_id": "travesia",
+            "stage_index": 0,
+            "cost": 44,
+            "revenue": 0,
+            "interest": 0,
+            "death_cost": 0,
+            "net": -44
+          },
+          {
+            "round_index": 2,
+            "stage_id": "minado",
+            "stage_index": 1,
+            "cost": 57.2,
+            "revenue": 0,
+            "interest": 0,
+            "death_cost": 0,
+            "net": -57.2
+          },
+          {
+            "round_index": 3,
+            "stage_id": "minado",
+            "stage_index": 1,
+            "cost": 57.2,
+            "revenue": 0,
+            "interest": 0,
+            "death_cost": 0,
+            "net": -57.2
+          },
+          {
+            "round_index": 3,
+            "stage_id": "minado",
+            "stage_index": 1,
+            "cost": 0,
+            "revenue": 0,
+            "interest": 5.12,
+            "death_cost": 0,
+            "net": -5.12
+          },
+          {
+            "round_index": 4,
+            "stage_id": "vuelta",
+            "stage_index": 2,
+            "cost": 35.2,
+            "revenue": 0,
+            "interest": 0,
+            "death_cost": 0,
+            "net": -35.2
+          },
+          {
+            "round_index": 5,
+            "stage_id": "vuelta",
+            "stage_index": 2,
+            "cost": 35.2,
+            "revenue": 0,
+            "interest": 0,
+            "death_cost": 0,
+            "net": -35.2
+          },
+          {
+            "round_index": 5,
+            "stage_id": "vuelta",
+            "stage_index": 2,
+            "cost": 0,
+            "revenue": 41.65,
+            "interest": 0,
+            "death_cost": 0,
+            "net": 41.65
+          },
+          {
+            "round_index": 5,
+            "stage_id": "vuelta",
+            "stage_index": 2,
+            "cost": 0,
+            "revenue": 0,
+            "interest": 6.81,
+            "death_cost": 0,
+            "net": -6.81
+          }
+        ],
+        "pending_shipments": [],
+        "first_arrival_round": 5,
+        "finished": false,
+        "crew": [
+          {
+            "name": "A. Ibarra",
+            "role": "piloto"
+          },
+          {
+            "name": "L. Ferrer",
+            "role": "minera"
+          },
+          {
+            "name": "D. Soto",
+            "role": "ingeniero de vuelo"
+          },
+          {
+            "name": "M. Roca",
+            "role": "geóloga"
+          }
+        ],
+        "withhold": false,
+        "withhold_votes": {},
+        "withheld": [],
+        "bids": {},
+        "window": {
+          "id": "media",
+          "label": "Ventana media",
+          "arrival_offset": 0,
+          "price_multiplier": 1,
+          "cost": 3
+        }
+      }
+    },
+    "shared": {
+      "tons_sold": 104.03999999999999,
+      "launch_window": 15,
+      "mission_day": 6
+    },
+    "rounds": [
+      {
+        "round_id": "8d2c5012-4e95-4661-91c9-c2d04f928566",
+        "stage_id": "travesia",
+        "stage_round": 0,
+        "round_index": 0,
+        "status": "resolved",
+        "deadline": "2026-11-16T18:41:29.415715+00:00",
+        "lines": {
+          "grp_bd7298d4fc81": {
+            "data": {
+              "line_id": "data",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_c2": "B",
+                "stu_b1": "B"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {
+                "stu_b1": "Prefiero A."
+              },
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "talento": {
+              "line_id": "talento",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_c2": "B",
+                "stu_b1": "B"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "propulsion": {
+              "line_id": "propulsion",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_c2": "B",
+                "stu_b1": "B"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "estructura": {
+              "line_id": "estructura",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_c2": "B",
+                "stu_b1": "B"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "navegacion": {
+              "line_id": "navegacion",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_c2": "B",
+                "stu_b1": "B"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "comunicaciones": {
+              "line_id": "comunicaciones",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "C"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "C"
+                }
+              ],
+              "votes": {
+                "stu_c2": "C",
+                "stu_b1": "C"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "C",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "centro_control": {
+              "line_id": "centro_control",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "C"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "C"
+                }
+              ],
+              "votes": {
+                "stu_c2": "C",
+                "stu_b1": "C"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "C",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "estacion": {
+              "line_id": "estacion",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "C"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "C"
+                }
+              ],
+              "votes": {
+                "stu_c2": "C",
+                "stu_b1": "C"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "C",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "liderazgo": {
+              "line_id": "liderazgo",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "A"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "A"
+                }
+              ],
+              "votes": {
+                "stu_c2": "A",
+                "stu_b1": "A"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "A",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "insumos": {
+              "line_id": "insumos",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_c2": "B",
+                "stu_b1": "B"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            }
+          },
+          "grp_e8ddcc441512": {
+            "data": {
+              "line_id": "data",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a1": "B",
+                "stu_c1": "B"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {
+                "stu_c1": "Prefiero A."
+              },
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "talento": {
+              "line_id": "talento",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a1": "B",
+                "stu_c1": "B"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "propulsion": {
+              "line_id": "propulsion",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a1": "B",
+                "stu_c1": "B"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "estructura": {
+              "line_id": "estructura",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a1": "B",
+                "stu_c1": "B"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "navegacion": {
+              "line_id": "navegacion",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a1": "B",
+                "stu_c1": "B"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "comunicaciones": {
+              "line_id": "comunicaciones",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "C"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "C"
+                }
+              ],
+              "votes": {
+                "stu_a1": "C",
+                "stu_c1": "C"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "C",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "centro_control": {
+              "line_id": "centro_control",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "C"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "C"
+                }
+              ],
+              "votes": {
+                "stu_a1": "C",
+                "stu_c1": "C"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "C",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "estacion": {
+              "line_id": "estacion",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "C"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "C"
+                }
+              ],
+              "votes": {
+                "stu_a1": "C",
+                "stu_c1": "C"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "C",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "liderazgo": {
+              "line_id": "liderazgo",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "A"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "A"
+                }
+              ],
+              "votes": {
+                "stu_a1": "A",
+                "stu_c1": "A"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "A",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "insumos": {
+              "line_id": "insumos",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a1": "B",
+                "stu_c1": "B"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            }
+          },
+          "grp_00fc5e468e95": {
+            "data": {
+              "line_id": "data",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a2": "B",
+                "stu_b2": "B"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {
+                "stu_b2": "Prefiero A."
+              },
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "talento": {
+              "line_id": "talento",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a2": "B",
+                "stu_b2": "B"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "propulsion": {
+              "line_id": "propulsion",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a2": "B",
+                "stu_b2": "B"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "estructura": {
+              "line_id": "estructura",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a2": "B",
+                "stu_b2": "B"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "navegacion": {
+              "line_id": "navegacion",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a2": "B",
+                "stu_b2": "B"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "comunicaciones": {
+              "line_id": "comunicaciones",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "C"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "C"
+                }
+              ],
+              "votes": {
+                "stu_a2": "C",
+                "stu_b2": "C"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "C",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "centro_control": {
+              "line_id": "centro_control",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "C"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "C"
+                }
+              ],
+              "votes": {
+                "stu_a2": "C",
+                "stu_b2": "C"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "C",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "estacion": {
+              "line_id": "estacion",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "C"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "C"
+                }
+              ],
+              "votes": {
+                "stu_a2": "C",
+                "stu_b2": "C"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "C",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "liderazgo": {
+              "line_id": "liderazgo",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "A"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "A"
+                }
+              ],
+              "votes": {
+                "stu_a2": "A",
+                "stu_b2": "A"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "A",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "insumos": {
+              "line_id": "insumos",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a2": "B",
+                "stu_b2": "B"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            }
+          },
+          "grp_00c33e44d665": {
+            "data": {
+              "line_id": "data",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": true
+            },
+            "talento": {
+              "line_id": "talento",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": true
+            },
+            "propulsion": {
+              "line_id": "propulsion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": true
+            },
+            "estructura": {
+              "line_id": "estructura",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": true
+            },
+            "navegacion": {
+              "line_id": "navegacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": true
+            },
+            "comunicaciones": {
+              "line_id": "comunicaciones",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": true
+            },
+            "centro_control": {
+              "line_id": "centro_control",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": true
+            },
+            "estacion": {
+              "line_id": "estacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": true
+            },
+            "liderazgo": {
+              "line_id": "liderazgo",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": true
+            },
+            "insumos": {
+              "line_id": "insumos",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": true
+            }
+          }
+        }
+      },
+      {
+        "round_id": "1855e01e-9715-4ed2-bf89-dacafc82b4d1",
+        "stage_id": "travesia",
+        "stage_round": 1,
+        "round_index": 1,
+        "status": "resolved",
+        "deadline": "2026-11-16T18:41:38.264220+00:00",
+        "lines": {
+          "grp_bd7298d4fc81": {
+            "data": {
+              "line_id": "data",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "talento": {
+              "line_id": "talento",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "propulsion": {
+              "line_id": "propulsion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estructura": {
+              "line_id": "estructura",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "navegacion": {
+              "line_id": "navegacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "comunicaciones": {
+              "line_id": "comunicaciones",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "C",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "centro_control": {
+              "line_id": "centro_control",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "C",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estacion": {
+              "line_id": "estacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "C",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "liderazgo": {
+              "line_id": "liderazgo",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "A",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "insumos": {
+              "line_id": "insumos",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            }
+          },
+          "grp_e8ddcc441512": {
+            "data": {
+              "line_id": "data",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "talento": {
+              "line_id": "talento",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "propulsion": {
+              "line_id": "propulsion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estructura": {
+              "line_id": "estructura",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "navegacion": {
+              "line_id": "navegacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "comunicaciones": {
+              "line_id": "comunicaciones",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "C",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "centro_control": {
+              "line_id": "centro_control",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "C",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estacion": {
+              "line_id": "estacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "C",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "liderazgo": {
+              "line_id": "liderazgo",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "A",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "insumos": {
+              "line_id": "insumos",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            }
+          },
+          "grp_00fc5e468e95": {
+            "data": {
+              "line_id": "data",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "talento": {
+              "line_id": "talento",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "propulsion": {
+              "line_id": "propulsion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estructura": {
+              "line_id": "estructura",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "navegacion": {
+              "line_id": "navegacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "comunicaciones": {
+              "line_id": "comunicaciones",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "C",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "centro_control": {
+              "line_id": "centro_control",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "C",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estacion": {
+              "line_id": "estacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "C",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "liderazgo": {
+              "line_id": "liderazgo",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "A",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "insumos": {
+              "line_id": "insumos",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            }
+          },
+          "grp_00c33e44d665": {
+            "data": {
+              "line_id": "data",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "talento": {
+              "line_id": "talento",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "propulsion": {
+              "line_id": "propulsion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estructura": {
+              "line_id": "estructura",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "navegacion": {
+              "line_id": "navegacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "comunicaciones": {
+              "line_id": "comunicaciones",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "centro_control": {
+              "line_id": "centro_control",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estacion": {
+              "line_id": "estacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "liderazgo": {
+              "line_id": "liderazgo",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "insumos": {
+              "line_id": "insumos",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            }
+          }
+        }
+      },
+      {
+        "round_id": "eee8eb3c-c970-48f9-a007-c888a69ad544",
+        "stage_id": "minado",
+        "stage_round": 0,
+        "round_index": 2,
+        "status": "resolved",
+        "deadline": "2026-11-16T18:41:38.552136+00:00",
+        "lines": {
+          "grp_bd7298d4fc81": {
+            "data": {
+              "line_id": "data",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_c2": "B",
+                "stu_b1": "B"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {
+                "stu_b1": "Prefiero A."
+              },
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "talento": {
+              "line_id": "talento",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_c2": "B",
+                "stu_b1": "B"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "propulsion": {
+              "line_id": "propulsion",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_c2": "B",
+                "stu_b1": "B"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "estructura": {
+              "line_id": "estructura",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_c2": "B",
+                "stu_b1": "B"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "navegacion": {
+              "line_id": "navegacion",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_c2": "B",
+                "stu_b1": "B"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "comunicaciones": {
+              "line_id": "comunicaciones",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "C"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "C"
+                }
+              ],
+              "votes": {
+                "stu_c2": "C",
+                "stu_b1": "C"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "C",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "centro_control": {
+              "line_id": "centro_control",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "C"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "C"
+                }
+              ],
+              "votes": {
+                "stu_c2": "C",
+                "stu_b1": "C"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "C",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "estacion": {
+              "line_id": "estacion",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "C"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "C"
+                }
+              ],
+              "votes": {
+                "stu_c2": "C",
+                "stu_b1": "C"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "C",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "liderazgo": {
+              "line_id": "liderazgo",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "A"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "A"
+                }
+              ],
+              "votes": {
+                "stu_c2": "A",
+                "stu_b1": "A"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "A",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "insumos": {
+              "line_id": "insumos",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_c2": "B",
+                "stu_b1": "B"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            }
+          },
+          "grp_e8ddcc441512": {
+            "data": {
+              "line_id": "data",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a1": "B",
+                "stu_c1": "B"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {
+                "stu_c1": "Prefiero A."
+              },
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "talento": {
+              "line_id": "talento",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a1": "B",
+                "stu_c1": "B"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "propulsion": {
+              "line_id": "propulsion",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a1": "B",
+                "stu_c1": "B"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "estructura": {
+              "line_id": "estructura",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a1": "B",
+                "stu_c1": "B"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "navegacion": {
+              "line_id": "navegacion",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a1": "B",
+                "stu_c1": "B"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "comunicaciones": {
+              "line_id": "comunicaciones",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "C"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "C"
+                }
+              ],
+              "votes": {
+                "stu_a1": "C",
+                "stu_c1": "C"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "C",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "centro_control": {
+              "line_id": "centro_control",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "C"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "C"
+                }
+              ],
+              "votes": {
+                "stu_a1": "C",
+                "stu_c1": "C"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "C",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "estacion": {
+              "line_id": "estacion",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "C"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "C"
+                }
+              ],
+              "votes": {
+                "stu_a1": "C",
+                "stu_c1": "C"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "C",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "liderazgo": {
+              "line_id": "liderazgo",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "A"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "A"
+                }
+              ],
+              "votes": {
+                "stu_a1": "A",
+                "stu_c1": "A"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "A",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "insumos": {
+              "line_id": "insumos",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a1": "B",
+                "stu_c1": "B"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            }
+          },
+          "grp_00fc5e468e95": {
+            "data": {
+              "line_id": "data",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a2": "B",
+                "stu_b2": "B"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {
+                "stu_b2": "Prefiero A."
+              },
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "talento": {
+              "line_id": "talento",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a2": "B",
+                "stu_b2": "B"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "propulsion": {
+              "line_id": "propulsion",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a2": "B",
+                "stu_b2": "B"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "estructura": {
+              "line_id": "estructura",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a2": "B",
+                "stu_b2": "B"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "navegacion": {
+              "line_id": "navegacion",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a2": "B",
+                "stu_b2": "B"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "comunicaciones": {
+              "line_id": "comunicaciones",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "C"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "C"
+                }
+              ],
+              "votes": {
+                "stu_a2": "C",
+                "stu_b2": "C"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "C",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "centro_control": {
+              "line_id": "centro_control",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "C"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "C"
+                }
+              ],
+              "votes": {
+                "stu_a2": "C",
+                "stu_b2": "C"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "C",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "estacion": {
+              "line_id": "estacion",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "C"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "C"
+                }
+              ],
+              "votes": {
+                "stu_a2": "C",
+                "stu_b2": "C"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "C",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "liderazgo": {
+              "line_id": "liderazgo",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "A"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "A"
+                }
+              ],
+              "votes": {
+                "stu_a2": "A",
+                "stu_b2": "A"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "A",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "insumos": {
+              "line_id": "insumos",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a2": "B",
+                "stu_b2": "B"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            }
+          },
+          "grp_00c33e44d665": {
+            "data": {
+              "line_id": "data",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "talento": {
+              "line_id": "talento",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "propulsion": {
+              "line_id": "propulsion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estructura": {
+              "line_id": "estructura",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "navegacion": {
+              "line_id": "navegacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "comunicaciones": {
+              "line_id": "comunicaciones",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "centro_control": {
+              "line_id": "centro_control",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estacion": {
+              "line_id": "estacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "liderazgo": {
+              "line_id": "liderazgo",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "insumos": {
+              "line_id": "insumos",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            }
+          }
+        }
+      },
+      {
+        "round_id": "065e325a-59e3-4c20-8709-7dcb41f1e690",
+        "stage_id": "minado",
+        "stage_round": 1,
+        "round_index": 3,
+        "status": "resolved",
+        "deadline": "2026-11-16T18:41:47.817119+00:00",
+        "lines": {
+          "grp_bd7298d4fc81": {
+            "data": {
+              "line_id": "data",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "talento": {
+              "line_id": "talento",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "propulsion": {
+              "line_id": "propulsion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estructura": {
+              "line_id": "estructura",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "navegacion": {
+              "line_id": "navegacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "comunicaciones": {
+              "line_id": "comunicaciones",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "C",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "centro_control": {
+              "line_id": "centro_control",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "C",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estacion": {
+              "line_id": "estacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "C",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "liderazgo": {
+              "line_id": "liderazgo",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "A",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "insumos": {
+              "line_id": "insumos",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            }
+          },
+          "grp_e8ddcc441512": {
+            "data": {
+              "line_id": "data",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "talento": {
+              "line_id": "talento",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "propulsion": {
+              "line_id": "propulsion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estructura": {
+              "line_id": "estructura",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "navegacion": {
+              "line_id": "navegacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "comunicaciones": {
+              "line_id": "comunicaciones",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "C",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "centro_control": {
+              "line_id": "centro_control",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "C",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estacion": {
+              "line_id": "estacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "C",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "liderazgo": {
+              "line_id": "liderazgo",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "A",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "insumos": {
+              "line_id": "insumos",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            }
+          },
+          "grp_00fc5e468e95": {
+            "data": {
+              "line_id": "data",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "talento": {
+              "line_id": "talento",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "propulsion": {
+              "line_id": "propulsion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estructura": {
+              "line_id": "estructura",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "navegacion": {
+              "line_id": "navegacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "comunicaciones": {
+              "line_id": "comunicaciones",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "C",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "centro_control": {
+              "line_id": "centro_control",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "C",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estacion": {
+              "line_id": "estacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "C",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "liderazgo": {
+              "line_id": "liderazgo",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "A",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "insumos": {
+              "line_id": "insumos",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            }
+          },
+          "grp_00c33e44d665": {
+            "data": {
+              "line_id": "data",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "talento": {
+              "line_id": "talento",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "propulsion": {
+              "line_id": "propulsion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estructura": {
+              "line_id": "estructura",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "navegacion": {
+              "line_id": "navegacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "comunicaciones": {
+              "line_id": "comunicaciones",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "centro_control": {
+              "line_id": "centro_control",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estacion": {
+              "line_id": "estacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "liderazgo": {
+              "line_id": "liderazgo",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "insumos": {
+              "line_id": "insumos",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            }
+          }
+        }
+      },
+      {
+        "round_id": "1914389e-a89b-44d3-9ab5-78a2e8573582",
+        "stage_id": "vuelta",
+        "stage_round": 0,
+        "round_index": 4,
+        "status": "resolved",
+        "deadline": "2026-11-16T18:41:48.060939+00:00",
+        "lines": {
+          "grp_bd7298d4fc81": {
+            "data": {
+              "line_id": "data",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_c2": "B",
+                "stu_b1": "B"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {
+                "stu_b1": "Prefiero A."
+              },
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "talento": {
+              "line_id": "talento",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_c2": "B",
+                "stu_b1": "B"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "propulsion": {
+              "line_id": "propulsion",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_c2": "B",
+                "stu_b1": "B"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "estructura": {
+              "line_id": "estructura",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_c2": "B",
+                "stu_b1": "B"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "navegacion": {
+              "line_id": "navegacion",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_c2": "B",
+                "stu_b1": "B"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "comunicaciones": {
+              "line_id": "comunicaciones",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "C"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "C"
+                }
+              ],
+              "votes": {
+                "stu_c2": "C",
+                "stu_b1": "C"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "C",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "centro_control": {
+              "line_id": "centro_control",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "C"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "C"
+                }
+              ],
+              "votes": {
+                "stu_c2": "C",
+                "stu_b1": "C"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "C",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "estacion": {
+              "line_id": "estacion",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "C"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "C"
+                }
+              ],
+              "votes": {
+                "stu_c2": "C",
+                "stu_b1": "C"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "C",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "liderazgo": {
+              "line_id": "liderazgo",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "A"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "A"
+                }
+              ],
+              "votes": {
+                "stu_c2": "A",
+                "stu_b1": "A"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "A",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "insumos": {
+              "line_id": "insumos",
+              "proposals": [
+                {
+                  "learner_id": "stu_c2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_c2": "B",
+                "stu_b1": "B"
+              },
+              "confidence": {
+                "stu_c2": 0.6,
+                "stu_b1": 0.6
+              },
+              "justifications": {
+                "stu_c2": "Ensayo.",
+                "stu_b1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            }
+          },
+          "grp_e8ddcc441512": {
+            "data": {
+              "line_id": "data",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a1": "B",
+                "stu_c1": "B"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {
+                "stu_c1": "Prefiero A."
+              },
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "talento": {
+              "line_id": "talento",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a1": "B",
+                "stu_c1": "B"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "propulsion": {
+              "line_id": "propulsion",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a1": "B",
+                "stu_c1": "B"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "estructura": {
+              "line_id": "estructura",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a1": "B",
+                "stu_c1": "B"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "navegacion": {
+              "line_id": "navegacion",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a1": "B",
+                "stu_c1": "B"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "comunicaciones": {
+              "line_id": "comunicaciones",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "C"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "C"
+                }
+              ],
+              "votes": {
+                "stu_a1": "C",
+                "stu_c1": "C"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "C",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "centro_control": {
+              "line_id": "centro_control",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "C"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "C"
+                }
+              ],
+              "votes": {
+                "stu_a1": "C",
+                "stu_c1": "C"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "C",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "estacion": {
+              "line_id": "estacion",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "C"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "C"
+                }
+              ],
+              "votes": {
+                "stu_a1": "C",
+                "stu_c1": "C"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "C",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "liderazgo": {
+              "line_id": "liderazgo",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "A"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "A"
+                }
+              ],
+              "votes": {
+                "stu_a1": "A",
+                "stu_c1": "A"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "A",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "insumos": {
+              "line_id": "insumos",
+              "proposals": [
+                {
+                  "learner_id": "stu_a1",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_c1",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a1": "B",
+                "stu_c1": "B"
+              },
+              "confidence": {
+                "stu_a1": 0.6,
+                "stu_c1": 0.6
+              },
+              "justifications": {
+                "stu_a1": "Ensayo.",
+                "stu_c1": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            }
+          },
+          "grp_00fc5e468e95": {
+            "data": {
+              "line_id": "data",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a2": "B",
+                "stu_b2": "B"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {
+                "stu_b2": "Prefiero A."
+              },
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "talento": {
+              "line_id": "talento",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a2": "B",
+                "stu_b2": "B"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "propulsion": {
+              "line_id": "propulsion",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a2": "B",
+                "stu_b2": "B"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "estructura": {
+              "line_id": "estructura",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a2": "B",
+                "stu_b2": "B"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "navegacion": {
+              "line_id": "navegacion",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a2": "B",
+                "stu_b2": "B"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "comunicaciones": {
+              "line_id": "comunicaciones",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "C"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "C"
+                }
+              ],
+              "votes": {
+                "stu_a2": "C",
+                "stu_b2": "C"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "C",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "centro_control": {
+              "line_id": "centro_control",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "C"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "C"
+                }
+              ],
+              "votes": {
+                "stu_a2": "C",
+                "stu_b2": "C"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "C",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "estacion": {
+              "line_id": "estacion",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "C"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "C"
+                }
+              ],
+              "votes": {
+                "stu_a2": "C",
+                "stu_b2": "C"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "C",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "liderazgo": {
+              "line_id": "liderazgo",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "A"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "A"
+                }
+              ],
+              "votes": {
+                "stu_a2": "A",
+                "stu_b2": "A"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "A",
+              "majority": true,
+              "is_carry_over": false
+            },
+            "insumos": {
+              "line_id": "insumos",
+              "proposals": [
+                {
+                  "learner_id": "stu_a2",
+                  "option_key": "B"
+                },
+                {
+                  "learner_id": "stu_b2",
+                  "option_key": "B"
+                }
+              ],
+              "votes": {
+                "stu_a2": "B",
+                "stu_b2": "B"
+              },
+              "confidence": {
+                "stu_a2": 0.6,
+                "stu_b2": 0.6
+              },
+              "justifications": {
+                "stu_a2": "Ensayo.",
+                "stu_b2": "Ensayo."
+              },
+              "dissent": {},
+              "winner": "B",
+              "majority": true,
+              "is_carry_over": false
+            }
+          },
+          "grp_00c33e44d665": {
+            "data": {
+              "line_id": "data",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "talento": {
+              "line_id": "talento",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "propulsion": {
+              "line_id": "propulsion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estructura": {
+              "line_id": "estructura",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "navegacion": {
+              "line_id": "navegacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "comunicaciones": {
+              "line_id": "comunicaciones",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "centro_control": {
+              "line_id": "centro_control",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estacion": {
+              "line_id": "estacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "liderazgo": {
+              "line_id": "liderazgo",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "insumos": {
+              "line_id": "insumos",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            }
+          }
+        }
+      },
+      {
+        "round_id": "27ce6c5b-e0ea-4bb3-bd6c-2302d5919237",
+        "stage_id": "vuelta",
+        "stage_round": 1,
+        "round_index": 5,
+        "status": "resolved",
+        "deadline": "2026-11-16T18:41:56.962397+00:00",
+        "lines": {
+          "grp_bd7298d4fc81": {
+            "data": {
+              "line_id": "data",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "talento": {
+              "line_id": "talento",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "propulsion": {
+              "line_id": "propulsion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estructura": {
+              "line_id": "estructura",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "navegacion": {
+              "line_id": "navegacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "comunicaciones": {
+              "line_id": "comunicaciones",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "C",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "centro_control": {
+              "line_id": "centro_control",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "C",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estacion": {
+              "line_id": "estacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "C",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "liderazgo": {
+              "line_id": "liderazgo",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "A",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "insumos": {
+              "line_id": "insumos",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            }
+          },
+          "grp_e8ddcc441512": {
+            "data": {
+              "line_id": "data",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "talento": {
+              "line_id": "talento",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "propulsion": {
+              "line_id": "propulsion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estructura": {
+              "line_id": "estructura",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "navegacion": {
+              "line_id": "navegacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "comunicaciones": {
+              "line_id": "comunicaciones",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "C",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "centro_control": {
+              "line_id": "centro_control",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "C",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estacion": {
+              "line_id": "estacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "C",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "liderazgo": {
+              "line_id": "liderazgo",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "A",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "insumos": {
+              "line_id": "insumos",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            }
+          },
+          "grp_00fc5e468e95": {
+            "data": {
+              "line_id": "data",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "talento": {
+              "line_id": "talento",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "propulsion": {
+              "line_id": "propulsion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estructura": {
+              "line_id": "estructura",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "navegacion": {
+              "line_id": "navegacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "comunicaciones": {
+              "line_id": "comunicaciones",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "C",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "centro_control": {
+              "line_id": "centro_control",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "C",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estacion": {
+              "line_id": "estacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "C",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "liderazgo": {
+              "line_id": "liderazgo",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "A",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "insumos": {
+              "line_id": "insumos",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            }
+          },
+          "grp_00c33e44d665": {
+            "data": {
+              "line_id": "data",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "talento": {
+              "line_id": "talento",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "propulsion": {
+              "line_id": "propulsion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estructura": {
+              "line_id": "estructura",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "navegacion": {
+              "line_id": "navegacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "comunicaciones": {
+              "line_id": "comunicaciones",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "centro_control": {
+              "line_id": "centro_control",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "estacion": {
+              "line_id": "estacion",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "liderazgo": {
+              "line_id": "liderazgo",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            },
+            "insumos": {
+              "line_id": "insumos",
+              "proposals": [],
+              "votes": {},
+              "confidence": {},
+              "justifications": {},
+              "dissent": {},
+              "winner": "B",
+              "majority": false,
+              "is_carry_over": false
+            }
+          }
+        }
+      }
+    ],
+    "events": [
+      {
+        "type": "auction_resolved",
+        "stage": "vuelta",
+        "windows": {
+          "grp_bd7298d4fc81": "temprana",
+          "grp_e8ddcc441512": "media",
+          "grp_00fc5e468e95": "tardia",
+          "grp_00c33e44d665": "media"
+        },
+        "at": "2026-11-15T18:41:48.061130+00:00"
+      }
+    ],
+    "agreements": [
+      {
+        "id": "0163f46320de",
+        "kind": "alianza",
+        "from": "grp_bd7298d4fc81",
+        "to": "grp_e8ddcc441512",
+        "status": "accepted",
+        "proposed_by": "stu_c2",
+        "responded_by": "stu_a1",
+        "at": "2026-11-15T18:41:47.664972+00:00",
+        "responded_at": "2026-11-15T18:41:47.688673+00:00"
+      }
+    ]
+  },
+  "ranking": {
+    "ranking": [
+      {
+        "group_id": "grp_00c33e44d665",
+        "name": "Grupo IA",
+        "npv": -234.08,
+        "score": 35,
+        "seguridad": 100,
+        "reputacion": 50,
+        "calibracion": 50,
+        "revenue": 41.65,
+        "budget": 0,
+        "debt": 143.08,
+        "deaths": 0,
+        "sold": 34.68,
+        "material_returned": 34.68,
+        "finished": false,
+        "progress": 16,
+        "rank": 1
+      },
+      {
+        "group_id": "grp_bd7298d4fc81",
+        "name": "Grupo 1",
+        "npv": -157.51,
+        "score": 32.8,
+        "seguridad": 100,
+        "reputacion": 50,
+        "calibracion": 0,
+        "revenue": 67.21,
+        "budget": 0,
+        "debt": 61.78,
+        "deaths": 0,
+        "sold": 34.68,
+        "material_returned": 34.68,
+        "finished": false,
+        "progress": 6,
+        "rank": 2
+      },
+      {
+        "group_id": "grp_e8ddcc441512",
+        "name": "Grupo 2",
+        "npv": -186.76,
+        "score": 29.2,
+        "seguridad": 100,
+        "reputacion": 50,
+        "calibracion": 0,
+        "revenue": 30.51,
+        "budget": 0,
+        "debt": 94.02000000000001,
+        "deaths": 0,
+        "sold": 34.68,
+        "material_returned": 34.68,
+        "finished": false,
+        "progress": 6,
+        "rank": 3
+      },
+      {
+        "group_id": "grp_00fc5e468e95",
+        "name": "Grupo 3",
+        "npv": -215.81,
+        "score": 27.5,
+        "seguridad": 100,
+        "reputacion": 50,
+        "calibracion": 0,
+        "revenue": 0,
+        "budget": 0,
+        "debt": 126.05,
+        "deaths": 0,
+        "sold": 0,
+        "material_returned": 0,
+        "finished": false,
+        "progress": 6,
+        "rank": 4
+      }
+    ],
+    "market_price": 0.507,
+    "tons_sold": 104.03999999999999
+  },
+  "debrief": {
+    "group_id": "grp_bd7298d4fc81",
+    "actual": {
+      "arrival_round": 4,
+      "tons": 34.68,
+      "npv": -157.51,
+      "revenue": 67.21,
+      "deaths": 0,
+      "death_cost": 0,
+      "debt": 61.78
+    },
+    "comparisons": [
+      {
+        "learner_id": "stu_c2",
+        "stage_id": "travesia",
+        "predicted": {
+          "arrival_round": 8,
+          "tons": 120,
+          "npv": 60,
+          "at": "2026-11-15T18:41:29.526575+00:00"
+        },
+        "actual": {
+          "arrival_round": 4,
+          "tons": 34.68,
+          "npv": -157.51,
+          "revenue": 67.21,
+          "deaths": 0,
+          "death_cost": 0,
+          "debt": 61.78
+        },
+        "error": {
+          "arrival_round": 4,
+          "tons": 85.32,
+          "npv": 217.51
+        }
+      },
+      {
+        "learner_id": "stu_b1",
+        "stage_id": "travesia",
+        "predicted": {
+          "arrival_round": 8,
+          "tons": 120,
+          "npv": 60,
+          "at": "2026-11-15T18:41:29.606517+00:00"
+        },
+        "actual": {
+          "arrival_round": 4,
+          "tons": 34.68,
+          "npv": -157.51,
+          "revenue": 67.21,
+          "deaths": 0,
+          "death_cost": 0,
+          "debt": 61.78
+        },
+        "error": {
+          "arrival_round": 4,
+          "tons": 85.32,
+          "npv": 217.51
+        }
+      },
+      {
+        "learner_id": "stu_c2",
+        "stage_id": "minado",
+        "predicted": {
+          "arrival_round": 8,
+          "tons": 120,
+          "npv": 60,
+          "at": "2026-11-15T18:41:38.744735+00:00"
+        },
+        "actual": {
+          "arrival_round": 4,
+          "tons": 34.68,
+          "npv": -157.51,
+          "revenue": 67.21,
+          "deaths": 0,
+          "death_cost": 0,
+          "debt": 61.78
+        },
+        "error": {
+          "arrival_round": 4,
+          "tons": 85.32,
+          "npv": 217.51
+        }
+      },
+      {
+        "learner_id": "stu_b1",
+        "stage_id": "minado",
+        "predicted": {
+          "arrival_round": 8,
+          "tons": 120,
+          "npv": 60,
+          "at": "2026-11-15T18:41:38.789016+00:00"
+        },
+        "actual": {
+          "arrival_round": 4,
+          "tons": 34.68,
+          "npv": -157.51,
+          "revenue": 67.21,
+          "deaths": 0,
+          "death_cost": 0,
+          "debt": 61.78
+        },
+        "error": {
+          "arrival_round": 4,
+          "tons": 85.32,
+          "npv": 217.51
+        }
+      },
+      {
+        "learner_id": "stu_c2",
+        "stage_id": "vuelta",
+        "predicted": {
+          "arrival_round": 8,
+          "tons": 120,
+          "npv": 60,
+          "at": "2026-11-15T18:41:48.250494+00:00"
+        },
+        "actual": {
+          "arrival_round": 4,
+          "tons": 34.68,
+          "npv": -157.51,
+          "revenue": 67.21,
+          "deaths": 0,
+          "death_cost": 0,
+          "debt": 61.78
+        },
+        "error": {
+          "arrival_round": 4,
+          "tons": 85.32,
+          "npv": 217.51
+        }
+      },
+      {
+        "learner_id": "stu_b1",
+        "stage_id": "vuelta",
+        "predicted": {
+          "arrival_round": 8,
+          "tons": 120,
+          "npv": 60,
+          "at": "2026-11-15T18:41:48.296075+00:00"
+        },
+        "actual": {
+          "arrival_round": 4,
+          "tons": 34.68,
+          "npv": -157.51,
+          "revenue": 67.21,
+          "deaths": 0,
+          "death_cost": 0,
+          "debt": 61.78
+        },
+        "error": {
+          "arrival_round": 4,
+          "tons": 85.32,
+          "npv": 217.51
+        }
+      }
+    ],
+    "timeline": [
+      {
+        "round_index": 0,
+        "stage_id": "travesia",
+        "winners": {
+          "data": "B",
+          "talento": "B",
+          "propulsion": "B",
+          "estructura": "B",
+          "navegacion": "B",
+          "comunicaciones": "C",
+          "centro_control": "C",
+          "estacion": "C",
+          "liderazgo": "A",
+          "insumos": "B"
+        }
+      },
+      {
+        "round_index": 1,
+        "stage_id": "travesia",
+        "winners": {
+          "data": "B",
+          "talento": "B",
+          "propulsion": "B",
+          "estructura": "B",
+          "navegacion": "B",
+          "comunicaciones": "C",
+          "centro_control": "C",
+          "estacion": "C",
+          "liderazgo": "A",
+          "insumos": "B"
+        }
+      },
+      {
+        "round_index": 2,
+        "stage_id": "minado",
+        "winners": {
+          "data": "B",
+          "talento": "B",
+          "propulsion": "B",
+          "estructura": "B",
+          "navegacion": "B",
+          "comunicaciones": "C",
+          "centro_control": "C",
+          "estacion": "C",
+          "liderazgo": "A",
+          "insumos": "B"
+        }
+      },
+      {
+        "round_index": 3,
+        "stage_id": "minado",
+        "winners": {
+          "data": "B",
+          "talento": "B",
+          "propulsion": "B",
+          "estructura": "B",
+          "navegacion": "B",
+          "comunicaciones": "C",
+          "centro_control": "C",
+          "estacion": "C",
+          "liderazgo": "A",
+          "insumos": "B"
+        }
+      },
+      {
+        "round_index": 4,
+        "stage_id": "vuelta",
+        "winners": {
+          "data": "B",
+          "talento": "B",
+          "propulsion": "B",
+          "estructura": "B",
+          "navegacion": "B",
+          "comunicaciones": "C",
+          "centro_control": "C",
+          "estacion": "C",
+          "liderazgo": "A",
+          "insumos": "B"
+        }
+      },
+      {
+        "round_index": 5,
+        "stage_id": "vuelta",
+        "winners": {
+          "data": "B",
+          "talento": "B",
+          "propulsion": "B",
+          "estructura": "B",
+          "navegacion": "B",
+          "comunicaciones": "C",
+          "centro_control": "C",
+          "estacion": "C",
+          "liderazgo": "A",
+          "insumos": "B"
+        }
+      }
+    ],
+    "events": []
+  },
+  "badges": {
+    "badges": [
+      {
+        "id": "mejor_calibrado",
+        "label": "Mejor calibrado",
+        "learner_id": "stu_c2"
+      },
+      {
+        "id": "mejor_disidencia",
+        "label": "Mejor disidencia",
+        "learner_id": "stu_b1"
+      },
+      {
+        "id": "decision_valiente",
+        "label": "Decisión más valiente",
+        "learner_id": null
+      }
+    ]
+  }
+}
